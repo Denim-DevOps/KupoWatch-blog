@@ -1,0 +1,14 @@
+title: KupoWatch
+description: A cloud-native observability engineering project by Denim Moran
+url: "https://denim-devops.github.io"
+baseurl: "/KupoWatch-blog"
+markdown: kramdown
+permalink: /log/:year/:month/:day/:title/
+exclude:
+  - README.md
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post

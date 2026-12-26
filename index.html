@@ -1,0 +1,24 @@
+---
+layout: default
+---
+<section class="hero">
+<div class="eyebrow"><span class="dot" aria-hidden="true"></span> Engineering project · In development</div>
+<h1>Building<br><span>KupoWatch.</span></h1>
+<p class="lede">A cloud-native synthetic monitoring platform for tracking service availability, response times and operational health.</p>
+<p>Follow the build as I explore infrastructure as code, container orchestration, observability and reliable delivery, documenting the decisions, trade-offs and incidents along the way.</p>
+<div class="tags"><span>Python</span><span>Flask</span><span>Terraform</span><span>Kubernetes</span><span>AWS</span><span>Prometheus</span></div>
+<a class="primary" href="#engineering-log">Read the engineering log ↓</a>
+</section>
+<section id="engineering-log" class="section">
+<div class="section-title"><div><p class="eyebrow">Build notes</p><h2>Engineering log</h2></div><span class="count">{{ site.posts.size }} entries</span></div>
+{% if site.posts.size > 0 %}
+<ul class="post-list">{% for post in site.posts %}<li><a href="{{ post.url | relative_url }}"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d %b %Y" }}</time><h3>{{ post.title | escape }}</h3><p>{{ post.description | default: post.excerpt | strip_html | truncate: 160 | escape }}</p><span class="read">Read entry →</span></a></li>{% endfor %}</ul>
+{% else %}
+<div class="empty"><span class="mark">●</span><h3>The build is about to begin.</h3><p>Technical write-ups will appear here as the project develops.</p></div>
+{% endif %}
+</section>
+<section class="section scope"><p class="eyebrow">Project scope</p><h2>What we're building</h2><div class="cards">
+<div><h3>Synthetic checks</h3><p>HTTP/API status, latency, availability and certificate expiry.</p></div>
+<div><h3>Cloud infrastructure</h3><p>Repeatable provisioning and workload orchestration with Terraform and Kubernetes.</p></div>
+<div><h3>Reliability</h3><p>Metrics, alerting, incident investigation and repeatable recovery.</p></div>
+</div></section>
